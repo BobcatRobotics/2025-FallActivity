@@ -1,2 +1,6 @@
-# 2025-FallActivity
-2025 Fall Activity for 177/429
+TODO:
+Add smart e-stop to the superstructure/better collision sensing
+Determine a more accurate moi, use characterization routines for this, even though were using torque current
+add cameras to advantagescope
+
+115, 75
